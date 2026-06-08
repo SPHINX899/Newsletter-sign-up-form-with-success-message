@@ -1,0 +1,47 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: hsl(234, 29%, 20%);
+}
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    background-color: hsl(0, 0%, 100%);
+    padding: 15px;
+    margin: 10px;
+}
+.maintxt{
+    color: hsl(235, 18%, 26%);
+}
+.btn1{
+    background-color: hsl(234, 29%, 20%);
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    margin-right: 15px;
+    border-radius: 8px;    
+    cursor: pointer;
+    font-weight: bold;
+    
+}
+.p1{
+    color: hsl(0, 0%,58%);
+}
+.card1{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+        height: 400px;
+        margin: 10px;
+
+}
+.card2{
+    height: 500px;
+}
+.card2 img{
+        height: 500px;
+}
